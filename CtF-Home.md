@@ -1,9 +1,9 @@
 ## Welcome to the CtF wiki!
 
-# About
+### About
 This is a algorithm challenge in which participants design an algorithm that multiple entities (a team) will operate under to capture the opponent's flag.
 
-# Rules
+### Rules
 You are allowed to read from **ALL** properties of Entity.  
 You are allowed to read from **ALL global variables except for "entities"**  
 You are allowed create any integer variables of reasonable amount.  
