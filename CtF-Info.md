@@ -39,4 +39,4 @@ _Note: "You" in this case refers to the Entity that is running the algorithm)_
 ### Capture Mechanics
 * You will enter the captured state `(this.alive = false)` if you are captured by the enemy.
 * During the captured state, you will not be able to control your movements, but you will simply walk towards the jailhouse.
-* In order to be free your captured teammates, you must reach the flaghouse, without being captured.
+* In order to be free your captured teammates, you must reach the jailhouse, without being captured.
