@@ -5,7 +5,7 @@
 Type: **Array**
 
 ### `.a`
-> current facing direction  
+> angle of the current facing direction 
 Type: **number**
 
 ### `.acceleration`
