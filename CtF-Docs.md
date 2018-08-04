@@ -9,7 +9,8 @@ Type: **Array**
 Type: **number**
 
 ### `.acceleration`
-> acceleration of self in _px/f^2_  
+> acceleration of self in _px/f^2  
+
 Type: **constant number**
 
 ### `.alignment`
@@ -26,10 +27,10 @@ Type: **number**
 
 ### `.discriminator`
 > the unique ID of this Entity  
-Type: **number**
+Type: **constant number**
 
 ### `.fC`
-> discriminator of the flag that was stolen by this Entity **(flaghouse-only)**  
+> discriminator of the flag that was stolen by this Entity **this simply refers to the flaghouse you to from**  
 Type: **number**
 
 ### `.fatigue`
@@ -54,7 +55,7 @@ Type: **number**
 
 ### `.max`
 > maximum stamina  
-Type: **number**
+Typtant number**
 
 ### `.msgCD`
 > the cool down before `.send()` can be used again in _f_  
@@ -66,7 +67,7 @@ Type: **number**
 
 ### `.restart`
 > threshold `.cd` must reach in order for this Entity to become active again in _f_  
-Type: **number**
+Typtant number**
 
 ### `.safe`
 > returns whether this Entity is in friendly territory  
