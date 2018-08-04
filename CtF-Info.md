@@ -23,20 +23,20 @@ You may clear out all existing previous examples, or simply comment them.
 
 You will be writing an algorithm that will be run by all Entities that are on your team.
 
-### Game Mechanics
+## Game Mechanics
 _Note: "You" in this case refers to the Entity that is running the algorithm)_
 
 * All players have the same base stats. However, traveling at a faster speed will more quickly use up all of one's stamina. Additionally, using up stamina will slowly build up fatigue which limits the maximum distance one can travel.
 * While in enemy territory, you will be able to be captured by any enemy that makes contact with you.
 * While you are in friendly territory, you will be able to capture any trespassing enemy by making contact with them. If they possess a flag, it will be returned to the flaghouse it was stolen from (at least it should).
 
-## Flaghouse Mechanics
+### Flaghouse Mechanics
 * All flaghouses have an active barrier surrounding them, mainly to prevent the enemy from just sitting on it (making it impossible to grab)
 * This barrier is only active while the flaghouse still possesses a flag.
 * You will be able to pass the barrier of the enemy flaghouse, but will be blocked by the flaghouse of your own team.
 * You can take the flag by simply becoming in contact with the flag (in the center), however this will remove the barrier and you will have to reach friendly territory (and score a point) before you get captured.
 
-## Capture Mechanics
+### Capture Mechanics
 * You will enter the captured state `(this.alive = false)` if you are captured by the enemy.
 * During the captured state, you will not be able to control your movements, but you will simply walk towards the jailhouse.
 * In order to be free your captured teammates, you must reach the flaghouse, without being captured.
