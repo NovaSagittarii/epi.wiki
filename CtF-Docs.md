@@ -22,7 +22,7 @@ Type: **number**
 Type: **boolean**
 
 ### `.cd`
-> the cool down before acting again in _f_  
+> the time (cool down) before moving again in _f_  
 Type: **number**
 
 ### `.discriminator`
@@ -42,8 +42,8 @@ Type: **number**
 Type: **boolean**
 
 ### `.fov`
-> field of view in _degrees_  
-Type: **number**
+> field of view in _degrees_ (affects what you can see from using `.look()`)  
+Type: **constant number**
 
 ### `.hasFlag`
 > returns whether this Entity possesses a flag  
@@ -54,15 +54,15 @@ Type: **boolean**
 Type: **number**
 
 ### `.max`
-> maximum stamina  
-Typtant number**
+> base maximum stamina  
+Type: **constant number**
 
 ### `.msgCD`
 > the cool down before `.send()` can be used again in _f_  
 Type: **number**
 
 ### `.regen`
-> the amount of stamina being regenerated per frame  
+> the amount of stamina being regenerated per frame (increases over time if you are not moving)  
 Type: **number**
 
 ### `.restart`
