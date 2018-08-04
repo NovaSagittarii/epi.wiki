@@ -30,7 +30,7 @@ Type: **number**
 Type: **constant number**
 
 ### `.fC`
-> discriminator of the flag that was stolen by this Entity **this simply refers to the flaghouse you to from**  
+> discriminator of the flag that was stolen by this Entity **this simply refers to the flaghouse you took the flag from**  
 Type: **number**
 
 ### `.fatigue`
