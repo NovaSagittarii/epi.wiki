@@ -10,7 +10,7 @@ Type: **number**
 
 ### `.acceleration`
 > acceleration of self in _px/f^2_  
-Type: **number**
+Type: **constant number**
 
 ### `.alignment`
 > the team this Entity is on  
@@ -29,7 +29,7 @@ Type: **number**
 Type: **number**
 
 ### `.fC`
-> discriminator of the flag that was stolen by this Entity  
+> discriminator of the flag that was stolen by this Entity **(flaghouse-only)**  
 Type: **number**
 
 ### `.fatigue`
@@ -37,7 +37,7 @@ Type: **number**
 Type: **number**
 
 ### `.flag`
-> returns if this Entity is a flaghouse (returns null if flag has been stolen)  
+> returns if this Entity is a flaghouse (returns null if flag has been stolen) **(flaghouse-only)**  
 Type: **boolean**
 
 ### `.fov`
