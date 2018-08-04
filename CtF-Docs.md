@@ -5,7 +5,7 @@
 Type: **Array**
 
 ### `.a`
-> angle of the current facing direction 
+> angle of the current facing direction  
 Type: **number**
 
 ### `.acceleration`
@@ -81,7 +81,7 @@ Type: **number**
 Type: **number**
 
 ### `.temp`
-> an array containing messages this Entity will send
+> an array containing messages this Entity will send  
 Type: **Array**
 
 ### `.topSpeed`
