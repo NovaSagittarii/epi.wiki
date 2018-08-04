@@ -33,7 +33,7 @@ Type: **number**
 Type: **number**
 
 ### `.fatigue`
-> the fatigue that this Entity has  
+> the fatigue that this Entity has, this builds up over time and will be subtracted from `.max` to create the (new) upper limit of the stamina one has.  
 Type: **number**
 
 ### `.flag`
@@ -73,7 +73,7 @@ Type: **number**
 Type: **boolean**
 
 ### `.stamina`
-> the current stamina of this Entity  
+> the current stamina of this Entity, recharges over time, only when not in motion, up to a maximum of `(this.max - this.fatigue)`. Stamina is required to make movements. (without it, you will be forced to rest until you can move again)  
 Type: **number**
 
 ### `.tA`
@@ -116,7 +116,7 @@ the range of the message is determined by `vol`
 louder messages cause a longer cooldown  
 
 ### `.wait(frames)`
-> suspends self for `frames` f  
+> suspends self for `frames` f. During suspension, you cannot move, but you will still be able to run your algorithm and recover stamina.  
 
 ### `.turn(angle)`
 > turns `angle` degrees  
