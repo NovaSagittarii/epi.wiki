@@ -9,11 +9,11 @@ This is a algorithm challenge in which participants design an algorithm that mul
 * You are allowed create any integer variables of reasonable amount.  
 * You are allowed to use (call functions) **ALL** properties of (this) Entity.  
 * You are allowed set/modify **ONLY** the 'RAM' property of Entity and integer variables you have created.  
-* You are allowed to use 'Math'.  
+* You are allowed to use 'Math' and other ES5 JS functions.  
 * You are NOT allowed to set/modify variables outside (this) Entity.  
 * You are NOT allowed to draw to canvas.   
 * You are NOT allowed set/modify properties of Entity other than 'RAM'.  
-* You are NOT allowed use functions other than 'Math' and properties of (this) Entity.
+* You are NOT allowed use functions other than 'Math', ES5 JS functions, and properties of (this) Entity.
 
 Note: You can either create and use properties of Entity.RAM or create and use variables of your own.
 
