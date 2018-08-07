@@ -29,6 +29,7 @@ _Note: "You" in this case refers to the Entity that is running the algorithm)_
 * All players have the same base stats. However, traveling at a faster speed will more quickly use up all of one's stamina. Additionally, using up stamina will slowly build up fatigue which limits the maximum distance one can travel.
 * While in enemy territory, you will be able to be captured by any enemy that makes contact with you.
 * While you are in friendly territory, you will be able to capture any trespassing enemy by making contact with them. If they possess a flag, it will be returned to the flaghouse it was stolen from (at least it should).
+* Each round will last 10kf. (10,000 frames)
 
 ### Flaghouse Mechanics
 * All flaghouses have an active barrier surrounding them, mainly to prevent the enemy from just sitting on it (making it impossible to grab)
